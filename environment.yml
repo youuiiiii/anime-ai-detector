@@ -11,3 +11,4 @@ dependencies:
       - pillow
       - numpy
       - opencv-python-headless
+      - watchdog
