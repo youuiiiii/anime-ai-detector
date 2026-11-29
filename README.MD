@@ -1,12 +1,12 @@
 # AI vs. Human Anime Image Classifier
 
-Undergraduate thesis deployment repository for classifying AI-generated vs. human-created anime illustrations using **ResNet-18** and **2D-DCT / 2D-FFT** frequency representations in **PyTorch**, served via **Streamlit**.
+Undergraduate thesis project that classifies anime illustrations as AI-generated or human-made using **ResNet-18** with **2D-DCT / 2D-FFT** frequency representations in **PyTorch**, served through a **Streamlit** app.
 
 ## Overview
 
-- **Dataset:** Curated 135,262-image subset of AnimeDL-2M after perceptual-hash deduplication, split 70/15/15 (20,445 test images).
-- **Models Evaluated:** Spatial ResNet-18 RGB baseline vs. ResNet-18 + RGB-channel 2D-DCT and 2D-FFT across 3 random seeds (`42`, `123`, `2026`).
-- **Results:** `ResNet-18 + DCT RGB` achieved **97.75% mean test accuracy** (**0.9686 macro F1**, **98.59% AI-class recall**), and findings were compiled into an IJ-AI journal manuscript.
+- **Dataset:** 135,262 images curated from AnimeDL-2M with perceptual-hash deduplication, split about 70/15/15 (20,445 test images).
+- **Models:** ResNet-18 RGB baseline, ResNet-18 + DCT/FFT (grayscale), and ResNet-18 + RGB-channel DCT/FFT.
+- **Result:** ResNet-18 + FFT RGB reached 97.54% test accuracy and 0.9657 macro F1-score in the thesis evaluation.
 
 ## Run Locally
 
@@ -16,8 +16,10 @@ conda activate thesis_cnn_dct_env
 streamlit run app.py
 ```
 
+Or install with `pip install -r requirements.txt`.
+
 ## Files
 
-- `app.py` — Streamlit web interface with cached PyTorch model loading for CPU/GPU inference
-- `models.py` — ResNet-18 and `ResNet18WithDCT` model definitions and prediction helpers
-- `best_resnet18_anime_ai_detector.pth` / `best_resnet18_dct_anime_ai_detector.pth` — Saved model weights
+- `app.py` — Streamlit interface with cached model loading for CPU/GPU inference
+- `models.py` — ResNet-18 and frequency-input model definitions plus prediction helpers
+- `artifacts/<model>/` — Model weights (`best_model.pth`) and test metrics for each variant
