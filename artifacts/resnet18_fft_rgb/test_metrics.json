@@ -1,0 +1,18 @@
+{
+    "mode": "fft_rgb",
+    "checkpoint": "results\\seed_2026\\resnet18_fft_rgb\\best_model.pth",
+    "num_test_samples": 20445,
+    "accuracy": 0.9776473465394963,
+    "precision_macro": 0.9669410412622284,
+    "recall_macro": 0.9711660576736647,
+    "f1_macro": 0.9690312871514537,
+    "precision_weighted": 0.9777731738377833,
+    "recall_weighted": 0.9776473465394963,
+    "f1_weighted": 0.9776976814561734,
+    "total_inference_time_seconds": 244.97241710004164,
+    "inference_time_per_image_seconds": 0.011982020890195238,
+    "class_names": [
+        "ai",
+        "human"
+    ]
+}

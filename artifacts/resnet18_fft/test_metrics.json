@@ -1,0 +1,18 @@
+{
+    "mode": "fft",
+    "checkpoint": "results\\resnet18_fft\\best_model.pth",
+    "num_test_samples": 20445,
+    "accuracy": 0.9735387625336268,
+    "precision_macro": 0.9647711097892755,
+    "recall_macro": 0.9613307645343578,
+    "f1_macro": 0.9630361759127055,
+    "precision_weighted": 0.9734570837885429,
+    "recall_weighted": 0.9735387625336268,
+    "f1_weighted": 0.9734896129724535,
+    "total_inference_time_seconds": 126.84559239999726,
+    "inference_time_per_image_seconds": 0.006204235382734031,
+    "class_names": [
+        "ai",
+        "human"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "mode": "resnet",
+    "checkpoint": "results\\seed_123\\resnet18\\best_model.pth",
+    "num_test_samples": 20445,
+    "accuracy": 0.9775984348251406,
+    "precision_macro": 0.9640337282571014,
+    "recall_macro": 0.9746012041208572,
+    "f1_macro": 0.9691763008371919,
+    "precision_weighted": 0.9780107751026911,
+    "recall_weighted": 0.9775984348251406,
+    "f1_weighted": 0.9777245264727566,
+    "total_inference_time_seconds": 137.94458059998578,
+    "inference_time_per_image_seconds": 0.0067471059232079135,
+    "class_names": [
+        "ai",
+        "human"
+    ]
+}
